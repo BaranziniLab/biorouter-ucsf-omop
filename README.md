@@ -2,7 +2,7 @@
 
 A Biorouter extension for the UCSF OMOP de-identified clinical database.
 
-Current version: **0.4.2**. Small queries stay on MCP; long queries and full
+Current version: **0.4.3**. Small queries stay on MCP; long queries and full
 exports run as monitored local jobs without tying up an MCP request.
 
 ## Install in BioRouter
